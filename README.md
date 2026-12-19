@@ -1,5 +1,7 @@
 # Spend Guard
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vulinh1704-spend-guard-950ac15c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vulinh1704-spend-guard-950ac15c)
+
 **A spending guard for AI agents that pay for APIs in USDC and NEAR.**
 
 ![An agent pays a paywall on Arc testnet. Spend Guard refuses a $0.40 price spike and a payment to an unknown address, then a $0.30 payment waits on the dashboard until a person clicks Approve.](docs/img/demo.gif)
